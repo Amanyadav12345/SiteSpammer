@@ -1,0 +1,13 @@
+# One search phrase per line. Edit freely; blank lines and lines starting with # are ignored.
+data center infrastructure management
+DCIM software
+DCIM vs BMS vs EPMS
+what is DCIM
+data center power and cooling monitoring
+data center alarm management
+data center 3D floor heat map
+data center capacity planning software
+self-hosted DCIM
+chiller plant monitoring data center
+data center thermal replay
+traps vs polling SNMP data center
